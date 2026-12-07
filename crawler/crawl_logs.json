@@ -1,1 +1,46 @@
-{}
+{
+  "https://drive.usercontent.google.com/download?id=1MYbYhW14kPK8yjmtaI5djYzhkis6Otjt&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-07T01:34:29.485965+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1IuUo2PrnlvG2Di46ULRWzVCC6voWrfcV&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-07T01:35:25.491475+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1Yv3goM82TqmdIgY6o-1ZbhPEp1Av-fQa&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-07T01:35:37.376731+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1cw2KIPf1myvyFNf0Nvzd8DtlVAiw8d3b&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-07T01:35:52.065810+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1ja1JuFfMzxfy56gBOMQLGYhwjyYlE57V&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-07T01:36:09.692241+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1l6wJcisrWPLXvCnzFQBiTGUCqexiPeym&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-07T01:36:13.746565+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1TAFpp0BHl4Uh_5buLNtC5hN8b0A4_JW9&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-07T01:36:16.724688+00:00"
+  },
+  "https://www.suara.com/news/2024/09/23/120119/download-contoh-soal-cpns-2024-lengkap-dengan-pembahasannya": {
+    "status": "ACTIVE",
+    "last_error": "SKIPPED_NON_QUESTION_PAGE",
+    "last_success_at": "2026-12-07T01:40:22.658934+00:00"
+  },
+  "https://www.suara.com/joglo/2023/09/07/143000/link-download-contoh-contoh-soal-cpns-2023-lengkap-dengan-kunci-jawaban": {
+    "consecutive_failures": 1,
+    "last_error": "404 Client Error: Not Found for url: https://www.suara.com/joglo/2023/09/07/143000/link-download-contoh-contoh-soal-cpns-2023-lengkap-dengan-kunci-jawaban?page=all"
+  }
+}
