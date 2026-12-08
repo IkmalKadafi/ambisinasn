@@ -42,5 +42,15 @@
   "https://www.suara.com/joglo/2023/09/07/143000/link-download-contoh-contoh-soal-cpns-2023-lengkap-dengan-kunci-jawaban": {
     "consecutive_failures": 1,
     "last_error": "404 Client Error: Not Found for url: https://www.suara.com/joglo/2023/09/07/143000/link-download-contoh-contoh-soal-cpns-2023-lengkap-dengan-kunci-jawaban?page=all"
+  },
+  "https://drive.usercontent.google.com/download?id=1N6oEyPOS-5nDAThK98CU3Wm3uCGgbmaS&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-08T06:36:48.500205+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1fFUHVaR_20itT3FQsyUDpyWEHMW-Jd1A&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-08T06:38:41.816717+00:00"
   }
 }
