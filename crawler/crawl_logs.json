@@ -56,5 +56,10 @@
   "https://www.detik.com/bali/berita/d-6934436/40-soal-skb-cpns-2023-lengkap-dengan-jawabannya-latihan-yuk": {
     "consecutive_failures": 1,
     "last_error": "HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=25)"
+  },
+  "https://drive.usercontent.google.com/download?id=1_CwHbCwDQa8vPWG5K0lDaxfbysL93An8&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-12T10:23:40.158199+00:00"
   }
 }
