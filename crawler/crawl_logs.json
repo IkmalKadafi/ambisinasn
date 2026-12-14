@@ -66,5 +66,10 @@
     "status": "PAUSED",
     "last_error": "SCAN_ONLY_PDF",
     "last_success_at": "2026-12-13T08:19:58.701772+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1JOQMozLkjoBR_ls1ZHXvA-vT3tcgnWrH&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-14T08:50:56.585569+00:00"
   }
 }
