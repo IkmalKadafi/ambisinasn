@@ -53,10 +53,6 @@
     "last_error": "SCAN_ONLY_PDF",
     "last_success_at": "2026-12-08T06:38:41.816717+00:00"
   },
-  "https://www.detik.com/bali/berita/d-6934436/40-soal-skb-cpns-2023-lengkap-dengan-jawabannya-latihan-yuk": {
-    "consecutive_failures": 2,
-    "last_error": "HTTPSConnectionPool(host='www.detik.com', port=443): Read timed out. (read timeout=25)"
-  },
   "https://drive.usercontent.google.com/download?id=1_CwHbCwDQa8vPWG5K0lDaxfbysL93An8&export=download&confirm=t": {
     "status": "PAUSED",
     "last_error": "SCAN_ONLY_PDF",
@@ -76,5 +72,10 @@
     "status": "PAUSED",
     "last_error": "SCAN_ONLY_PDF",
     "last_success_at": "2026-12-15T14:54:19.188679+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=1JmyV2oDRBQ7e_10gv16BPxS1g2w1QMAg&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-16T09:02:57.272368+00:00"
   }
 }
