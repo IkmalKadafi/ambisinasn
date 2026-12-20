@@ -97,5 +97,10 @@
     "status": "PAUSED",
     "last_error": "SCAN_ONLY_PDF",
     "last_success_at": "2026-12-19T22:39:58.527405+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=17ugzsUOQhyJxO6OwgH70-2eObZfh816T&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-20T22:58:26.943774+00:00"
   }
 }
