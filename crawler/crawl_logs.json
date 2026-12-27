@@ -132,5 +132,10 @@
     "status": "PAUSED",
     "last_error": "SCAN_ONLY_PDF",
     "last_success_at": "2026-12-26T23:14:54.212614+00:00"
+  },
+  "https://drive.usercontent.google.com/download?id=16LMRZkS0qqUkaAKeTqNV_j3WJRiYfdWB&export=download&confirm=t": {
+    "status": "PAUSED",
+    "last_error": "SCAN_ONLY_PDF",
+    "last_success_at": "2026-12-27T23:24:35.983194+00:00"
   }
 }
